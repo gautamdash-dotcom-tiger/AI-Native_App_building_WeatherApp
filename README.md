@@ -87,6 +87,50 @@ The application was built following these structured steps:
 
 ---
 
+## 🚀 Deployment Instructions
+
+### 1. Exporting from Google AI Studio to GitHub
+
+1. Open your project in **Google AI Studio Build**.
+2. In the top-right header / settings menu, click the **Export** button.
+3. Select **Export to GitHub** (or connect your GitHub account if prompted).
+4. Choose or create a new target repository name (e.g. `skycast-weather-app`) and click **Create Repository**.
+5. Google AI Studio will push all source code, assets, configuration files (`wrangler.jsonc`, `package.json`, `public/`), and commits directly to your GitHub repository.
+
+---
+
+### 2. Deploying from GitHub to Cloudflare
+
+#### Option A: Automatic Git Integration via Cloudflare Dashboard (Recommended)
+
+1. Log into your **[Cloudflare Dashboard](https://dash.cloudflare.com/)**.
+2. Navigate to **Workers & Pages** > **Create application** > **Pages** > **Connect to Git**.
+3. Authorize Cloudflare to access your GitHub account and select your repository (`skycast-weather-app`).
+4. Set up the Build Settings:
+   - **Framework Preset**: `Vite` (or `None`)
+   - **Build Command**: `npm run build`
+   - **Build Output Directory**: `dist`
+5. Click **Save and Deploy**. Cloudflare will build and host your app on `*.pages.dev` or `*.workers.dev` with automatic deployment on every git push.
+
+#### Option B: Manual CLI Deployment with Wrangler
+
+1. Clone your repository locally:
+   ```bash
+   git clone https://github.com/your-username/skycast-weather-app.git
+   cd skycast-weather-app
+   ```
+2. Install dependencies and build static assets:
+   ```bash
+   npm install
+   npm run build
+   ```
+3. Deploy directly to Cloudflare Pages using Wrangler:
+   ```bash
+   npx wrangler pages deploy ./dist
+   ```
+
+---
+
 ## ☁️ Cloudflare Pages Configuration
 
 The repository includes Cloudflare configuration files for seamless deployment to Cloudflare Pages / Cloudflare Workers:
