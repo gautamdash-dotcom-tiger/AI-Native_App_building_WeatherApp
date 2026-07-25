@@ -4,6 +4,13 @@ SkyCast is a modern, responsive weather forecast web application built with **Re
 
 ---
 
+## 🌐 Application Links
+
+- **Live Shared App**: [https://ais-pre-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app](https://ais-pre-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app)
+- **Development App**: [https://ais-dev-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app](https://ais-dev-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app)
+
+---
+
 ## 🌟 Key Features
 
 1. **City Search & Geocoding**
