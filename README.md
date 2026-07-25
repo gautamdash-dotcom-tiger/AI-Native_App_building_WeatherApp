@@ -6,6 +6,7 @@ SkyCast is a modern, responsive weather forecast web application built with **Re
 
 ## 🌐 Application Links
 
+- **Cloudflare Deployment**: [https://weatherappaibuilding.gautam-dash.workers.dev/](https://weatherappaibuilding.gautam-dash.workers.dev/)
 - **Live Shared App**: [https://ais-pre-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app](https://ais-pre-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app)
 - **Development App**: [https://ais-dev-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app](https://ais-dev-2lgehmahn3wtesnmsvkatl-385963998204.asia-southeast1.run.app)
 
@@ -83,6 +84,22 @@ The application was built following these structured steps:
 - **Geocoding API**: `https://geocoding-api.open-meteo.com/v1/search`
 - **Forecast API**: `https://api.open-meteo.com/v1/forecast`
 - **Air Quality API**: `https://air-quality-api.open-meteo.com/v1/air-quality`
+
+---
+
+## ☁️ Cloudflare Pages Configuration
+
+The repository includes Cloudflare configuration files for seamless deployment to Cloudflare Pages / Cloudflare Workers:
+
+- **`wrangler.jsonc`**: Wrangler CLI configuration declaring project name and output build directory (`./dist`).
+- **`public/_redirects`**: Configures single-page app (SPA) routing fallback (`/* /index.html 200`) so direct deep routes work smoothly on Cloudflare Pages.
+- **`public/_headers`**: Enforces baseline security headers (`X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`).
+
+To deploy to Cloudflare Pages via Wrangler:
+```bash
+npm run build
+npm run deploy
+```
 
 ---
 
