@@ -1,0 +1,6 @@
+{
+  "name": "Weather App",
+  "description": "Real-time weather forecast app with geocoding location search, hourly trends, 7-day extended forecasts, interactive charts, detailed metrics, and saved favorite locations using Open-Meteo API.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
